@@ -6,7 +6,7 @@ I've decided to focus my first R project in exploring data related to various pl
 
 I'm focusing on county data for this project. I've evaluated two types of data features in order to narrow down the counties I'm interested in: home prices and wave quality. We are looking for an affordable place to live near a warm water beach, with good surf. I've focused the analysis on CA, NC, SC, and FL.
 
-Home prices are currently coming from the zillow home value index. Wave quality data comes from buoy data provided by the NBDC. 
+Home prices are currently coming from the zillow home value index (zhvi). Wave quality data comes from buoy data provided by the NBDC. 
 
 # choropleth
 ![current choropleth](https://github.com/lanceDamage/R/blob/master/RplotSENoB.png)
