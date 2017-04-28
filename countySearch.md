@@ -40,6 +40,7 @@ I've tried setting inherit.aes to false and making sure my data frame is not a f
 
 # here is my code so far
 [GitHub Location](https://github.com/lanceDamage/R/blob/master/zhvimapSE.R)
+
     #clean up environment
     rm(list = ls())
 
