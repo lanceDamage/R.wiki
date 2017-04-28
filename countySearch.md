@@ -20,11 +20,11 @@ I can't add a geom layer to provide the point location of nearby buoys without i
 My first errors are related to trying to create a data frame that is not a vector. I get the following warning:
 
 ***
-_Warning messages:_
+_"Warning messages:_
 _1: In as.data.frame.numeric(buoyID, index, lat, lon) :_
   _'row.names' is not a character vector of length 2 -- omitting it. Will be an error!_
 _2: In if (!optional) names(value) <- nm :_
-  _the condition has length > 1 and only the first element will be used _
+  _the condition has length > 1 and only the first element will be used "_
 ***
 
 
