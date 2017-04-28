@@ -16,6 +16,7 @@ As far as I can tell, the zhvi does not have data for some counties, which expla
 # current problem
 I can't add a geom layer to provide the point location of nearby buoys without it breaking my code. 
 
+
 My first errors are related to trying to create a data frame that is not a vector. I get the following warning:
 
 ***
@@ -25,6 +26,7 @@ Warning messages:
 2: In if (!optional) names(value) <- nm :
   the condition has length > 1 and only the first element will be used 
 ***
+
 
 I get a couple different error messages relating to trying to use discrete data on a continuous scale, and the inverse.
 Right now, I get:
