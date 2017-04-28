@@ -33,7 +33,6 @@ Right now, I get:
 
 ***
 _ "Error in (function (..., row.names = NULL, check.rows = FALSE, check.names = TRUE,  :_
-
   _arguments imply differing number of rows: 2, 0 "_
 ***
 
