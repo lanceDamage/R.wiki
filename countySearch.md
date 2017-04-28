@@ -32,7 +32,7 @@ I get a couple different error messages relating to trying to use discrete data 
 Right now, I get:
 
 ***
-_ "Error in (function (..., row.names = NULL, check.rows = FALSE, check.names = TRUE,  : _
+_ "Error in (function (..., row.names = NULL, check.rows = FALSE, check.names = TRUE,  :_
   _arguments imply differing number of rows: 2, 0 "_
 ***
 
