@@ -20,11 +20,11 @@ I can't add a geom layer to provide the point location of nearby buoys without i
 My first errors are related to trying to create a data frame that is not a vector. I get the following warning:
 
 ***
-Warning messages:
-1: In as.data.frame.numeric(buoyID, index, lat, lon) :
-  'row.names' is not a character vector of length 2 -- omitting it. Will be an error!
-2: In if (!optional) names(value) <- nm :
-  the condition has length > 1 and only the first element will be used 
+_Warning messages:_
+_1: In as.data.frame.numeric(buoyID, index, lat, lon) :_
+  _'row.names' is not a character vector of length 2 -- omitting it. Will be an error!_
+_2: In if (!optional) names(value) <- nm :_
+  _the condition has length > 1 and only the first element will be used _
 ***
 
 
@@ -32,8 +32,8 @@ I get a couple different error messages relating to trying to use discrete data 
 Right now, I get:
 
 ***
-Error in (function (..., row.names = NULL, check.rows = FALSE, check.names = TRUE,  : 
-  arguments imply differing number of rows: 2, 0
+_Error in (function (..., row.names = NULL, check.rows = FALSE, check.names = TRUE,  : _
+  _arguments imply differing number of rows: 2, 0_
 ***
 
 I've tried setting inherit.aes to false and making sure my data frame is not a factor but a numeric. I can't seem to execute those fixes well. 
