@@ -11,7 +11,7 @@ Home prices are currently coming from the zillow home value index. Wave quality 
 # choropleth
 image coming soon.
 
-# current issue
+# current problem
 I can get a choropleth with polygon geoms to work, but I can't add a geom layer to provide the point location of nearby buoys.
 
 # here is my code so far
