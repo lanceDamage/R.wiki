@@ -39,7 +39,7 @@ Error in (function (..., row.names = NULL, check.rows = FALSE, check.names = TRU
 I've tried setting inherit.aes to false and making sure my data frame is not a factor but a numeric. I can't seem to execute those fixes well. 
 
 # here is my code so far
-[GitHub Location](https://github.com/lanceDamage/R/blob/master/zhvimapSE.R)
+[GitHub repository](https://github.com/lanceDamage/R/blob/master/zhvimapSE.R)
 
     #clean up environment
     rm(list = ls())
