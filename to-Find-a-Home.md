@@ -9,7 +9,7 @@ I'm focusing on county data for this project. I've evaluated two types of data f
 Home prices are currently coming from the zillow home value index. Wave quality data comes from buoy data provided by the NBDC. 
 
 # choropleth
-image coming soon.
+![current choropleth](https://github.com/lanceDamage/R/blob/master/RplotSENoB.png)
 
 # current problem
 I can get a choropleth with polygon geoms to work, but I can't add a geom layer to provide the point location of nearby buoys.
