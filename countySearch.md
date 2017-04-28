@@ -14,7 +14,27 @@ As far as I can tell, the zhvi does not have data for some counties, which expla
 ![current choropleth](https://github.com/lanceDamage/R/blob/master/RplotSENoB.png)
 
 # current problem
-I can't add a geom layer to provide the point location of nearby buoys.
+I can't add a geom layer to provide the point location of nearby buoys without it breaking my code. 
+
+My first errors are related to trying to create a data frame that is not a vector. I get the following warning:
+
+***
+Warning messages:
+1: In as.data.frame.numeric(buoyID, index, lat, lon) :
+  'row.names' is not a character vector of length 2 -- omitting it. Will be an error!
+2: In if (!optional) names(value) <- nm :
+  the condition has length > 1 and only the first element will be used 
+***
+
+I get a couple different error messages relating to trying to use discrete data on a continuous scale, and the inverse.
+Right now, I get:
+
+***
+Error in (function (..., row.names = NULL, check.rows = FALSE, check.names = TRUE,  : 
+  arguments imply differing number of rows: 2, 0
+***
+
+I've tried setting inherit.aes to false and making sure my data frame is not a factor but a numeric. I can't seem to execute those fixes well. 
 
 # here is my code so far
 
@@ -57,6 +77,7 @@ I can't add a geom layer to provide the point location of nearby buoys.
     lon <- as.numeric(as.character(lon.factor))
 
     buoyPassSE <- as.data.frame(buoyID, index, lat, lon, row.names = NULL)
+    #first error message above. ....row names is not a character vector length of 2
 
     #data formatting so that I'm only focusing on certain states
     zchomesCoast <- filter(zchomes, grepl('FL|SC|NC', zchomes$State))
