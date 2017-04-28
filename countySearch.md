@@ -8,6 +8,8 @@ I'm focusing on county data for this project. I've evaluated two types of data f
 
 Home prices are currently coming from the zillow home value index (zhvi). Wave quality data comes from buoy data provided by the NBDC. 
 
+As far as I can tell, the zhvi does not have data for some counties, which explains the blanks in the choropleth. I verified this for Brewster County in in Texas, and La Paz county in Arizona.
+
 # choropleth
 ![current choropleth](https://github.com/lanceDamage/R/blob/master/RplotSENoB.png)
 
