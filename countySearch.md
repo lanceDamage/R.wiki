@@ -32,8 +32,8 @@ I get a couple different error messages relating to trying to use discrete data 
 Right now, I get:
 
 ***
-_"Error in (function (..., row.names = NULL, check.rows = FALSE, check.names = TRUE,  : _
-  _arguments imply differing number of rows: 2, 0"_
+_ "Error in (function (..., row.names = NULL, check.rows = FALSE, check.names = TRUE,  : _
+  _arguments imply differing number of rows: 2, 0 "_
 ***
 
 I've tried setting inherit.aes to false and making sure my data frame is not a factor but a numeric. I can't seem to execute those fixes well. 
