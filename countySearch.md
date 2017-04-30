@@ -103,7 +103,7 @@ I've tried setting inherit.aes to false and making sure my data frame is not a f
        geom_polygon(data = countyCoastSurf_df, aes(long, lat,group=group), fill='#66ff66', colour= (alpha=1))+
   
     #I can't get the following points to also show up on this map.
-    #without this line, the script works.
+    #without this line, the choropleth works.
       geom_point(data = buoyPassSE, aes(x = lon, y = lat, fill = diff, group=group), inherit.aes = FALSE, alpha = 0.8, 
       size = 5, pch = 21) +
 
