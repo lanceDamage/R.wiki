@@ -32,7 +32,7 @@ I've tried setting inherit.aes to false and making sure my data frame is not a f
 ![current choropleth](https://github.com/lanceDamage/R/blob/master/RplotSENoB.png)
 
 # here is my code so far
-[GitHub repository](https://github.com/lanceDamage/R/blob/master/zhvimapSE.R)
+[repository](https://github.com/lanceDamage/R/blob/master/zhvimapSE.R)
 
     #clean up environment
     rm(list = ls())
