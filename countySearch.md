@@ -60,7 +60,7 @@ I've tried setting inherit.aes to false and making sure my data frame is not a f
     county_df <- map_data("county")
     state_df <- map_data("state")
 
-    #creating a data frame of buoys I'd like to plot. Also tring to convert factors which I hope will avert errors I'm 
+    #creating a data frame of weathrt buoys I'd like to plot. Also tring to convert factors which I hope will avert errors I'm 
     getting below.
     buoyID.factor <- factor(c(41110,44096))
     index.factor <- factor(c(2713480,2791621))
