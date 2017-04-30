@@ -114,6 +114,6 @@ I've tried setting inherit.aes to false and making sure my data frame is not a f
 
 I'm focusing on county data for this project. I've evaluated two types of data features in order to narrow down the counties I'm interested in: home prices and wave quality. We are looking for an affordable place to live near a warm water beach, with good surf. I've focused the analysis on CA, NC, SC, and FL.
 
-Home prices are currently coming from the zillow home value index (zhvi). Wave quality data comes from buoy data provided by the NBDC. 
+Home prices are currently coming from the zillow home value index (zhvi). Wave quality data comes from buoy data provided by the National Buoy Data Center. 
 
 As far as I can tell, the zhvi does not have data for some counties, which explains the blanks in the choropleth. I verified this for Brewster County in in Texas, and La Paz county in Arizona.
