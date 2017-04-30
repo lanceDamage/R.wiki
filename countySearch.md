@@ -15,7 +15,7 @@ _2: In if (!optional) names(value) <- nm :_
 ***
 
 
-I get a couple different error messages relating to trying to use discrete data on a continuous scale, and the inverse.
+Later, when I'm trying to plot, I get a couple different error messages relating to trying to use discrete data on a continuous scale, and the inverse.
 Right now, I get:
 
 ***
