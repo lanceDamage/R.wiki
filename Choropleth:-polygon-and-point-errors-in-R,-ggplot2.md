@@ -1,6 +1,6 @@
 I've decided to focus my first R project building a very simple scoring system to help narrow down the counties in the US where there is the potential for good surf and cheap housing. I apologize in advance for what I am sure is bloated and hammered code. I am open to any suggestions. 
 
-For the choropleth, red means the county is not a candidate, and light yellow means that it is. Green counties are an arbitrary overlay of places I'd like to focus on. 
+For the choropleth, red means the county is not a candidate, and light yellow means that it is. I did this exercise for the entire country, but decided to focus on certain states in the Southeast after a little bit of research. Green counties are an arbitrary overlay of places I'd like to focus on. 
 
 In an ideal scenario, there would be little red dots off the coast representing buoys that provided wave data that met my requirements. 
 
