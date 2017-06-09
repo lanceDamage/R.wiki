@@ -1,6 +1,6 @@
 I've decided to focus my first R project building a very simple scoring system to help narrow down the counties in the US where there is the potential for good surf and cheap housing. I apologize in advance for what I am sure is bloated and hammered code. I am open to any suggestions. 
 
-For the choropleth, red means the county is not a candidate, and light yellow means that it is. Green counties are an arbitrary overlay of places I'd like o focus on. In an ideal scenario, there would be little red dots off the coast representing buoys that provided wave data that met my requirements. 
+For the choropleth, red means the county is not a candidate, and light yellow means that it is. Green counties are an arbitrary overlay of places I'd like to focus on. In an ideal scenario, there would be little red dots off the coast representing buoys that provided wave data that met my requirements. 
 
 # Current problem
 **I can't add a geom layer to provide the point location of nearby buoys without breaking my choropleth. The choropleth is of US counties and the buoys are geom_points outside of those counties, but still on the same coordinate grid, I think.**
