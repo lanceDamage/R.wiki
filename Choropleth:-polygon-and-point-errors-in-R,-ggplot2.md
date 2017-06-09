@@ -1,5 +1,7 @@
 I've decided to focus my first R project building a very simple scoring system to help narrow down the counties in the US where there is the potential for good surf and cheap housing. I apologize in advance for what I am sure is bloated and hammered code. I am open to any suggestions. 
 
+For the choropleth, red means the county is not a candidate, and light yellow means that it is. 
+
 # Current problem
 **I can't add a geom layer to provide the point location of nearby buoys without breaking my choropleth. The choropleth is of US counties and the buoys are geom_points outside of those counties, but still on the same coordinate grid, I think.**
 
@@ -110,9 +112,9 @@ I've tried setting inherit.aes to false and making sure my data frame is not a f
       theme_nothing()+ 
       coord_map(xlim = c(-90, -70),ylim = c(25, 37))
 
-# scoring system 
+# Scoring system 
 
-I'm focusing on county data for this project. I've evaluated two types of data features in order to narrow down the counties I'm interested in: home prices and wave quality. We are looking for an affordable place to live near a warm water beach, with good surf. I've focused the analysis on CA, NC, SC, and FL.
+I'm focusing on county data for this project. I've evaluated two types of data features in order to narrow down the counties I'm interested in: home prices and wave quality. I've focused the analysis on CA, NC, SC, and FL.
 
 Home prices are currently coming from the zillow home value index (zhvi). Wave quality data comes from buoy data provided by the National Buoy Data Center. 
 
