@@ -114,7 +114,7 @@ I've tried setting inherit.aes to false and making sure my data frame is not a f
       theme_nothing()+ 
       coord_map(xlim = c(-90, -70),ylim = c(25, 37))
 
-# Scoring system 
+# Details
 
 I'm focusing on county data for this project. I've evaluated two types of data features in order to narrow down the counties I'm interested in: home prices and wave quality. I've focused the analysis on CA, NC, SC, and FL.
 
