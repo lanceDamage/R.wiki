@@ -1,7 +1,7 @@
 I've decided to focus my first R project building a very simple scoring system to help narrow down the counties in the US where there is the potential for good surf and cheap housing. I apologize in advance for what I am sure is bloated and hammered code. I am open to any suggestions. 
 
-# current problem
-I can't add a geom layer to provide the point location of nearby buoys without breaking my choropleth. The choropleth is of US counties and the buoys are geom_points outside of those counties, but still on the same coordinate grid, I think.
+# Current problem
+**I can't add a geom layer to provide the point location of nearby buoys without breaking my choropleth. The choropleth is of US counties and the buoys are geom_points outside of those counties, but still on the same coordinate grid, I think.**
 
 
 My first errors are related to trying to create a data frame that is not a vector. I get the following warning:
