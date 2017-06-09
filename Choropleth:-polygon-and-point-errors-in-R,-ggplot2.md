@@ -28,10 +28,10 @@ I've tried setting inherit.aes to false and making sure my data frame is not a f
 
 
 
-# choropleth
+# Choropleth
 ![current choropleth](https://github.com/lanceDamage/R/blob/master/RplotSENoB.png)
 
-# here is my code so far
+# My code so far
 [repository](https://github.com/lanceDamage/R/blob/master/zhvimapSE.R)
 
     #clean up environment
